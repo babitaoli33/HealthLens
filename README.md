@@ -1,3 +1,17 @@
+> **Forked from [Rajbeer-117/HealthLens](https://github.com/Rajbeer-117/HealthLens).**
+> Team project for COMP 8967 Internship Project I, University of Windsor (Fall 2026), with business partner PranaChain.
+> Team: Rabiya Javed Farooq (AI Lead), Haya Shah (Frontend & Validation), Rajbeer Kaur Dutta (Data), Babita Oli (Backend).
+
+## My contribution (Backend)
+
+- Built the Flask and SQLite backend, including the routes behind the AI summary, the "Ask HealthLens" assistant, file uploads and Google Drive import
+- Wrote the data pipeline that turns 11-sheet patient spreadsheets into clean time series
+- Built the analysis engine (trends, anomalies, lab ranges, relationships, data quality) and the numbered evidence register the AI must cite
+- Wrote 60+ automated tests: a 40-test suite for the engine, guardrails, mock LLM and API, plus 24 security tests
+- Validated the engine on 900 patient records with 0 errors and 0 guardrail violations
+- Added the admin dashboard, stronger password rules, identity checks and the local database design
+
+
 # HealthLens: AI Health Intelligence with a Large Language Model
 
 **COMP 8967 Internship Project I · University of Windsor · Group 7**
